@@ -8,19 +8,22 @@
 <link rel="stylesheet" href="vendor/maplibre-gl.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&display=swap">
 <style>
-:root{color-scheme:light;--ink:#1a1817;--soft:#5d5854;--line:#dcd7d1;--panel:#fff;--water:#dfe6ea;--go:#0d7680}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;height:100vh;height:100dvh;display:grid;grid-template-columns:330px minmax(0,1fr);background:var(--panel);color:var(--ink);font:15px/1.45 "Libre Franklin",system-ui,sans-serif}
-aside{overflow-y:auto;padding:22px 20px 16px;border-right:1px solid var(--line)}
-h1{font-size:29px;line-height:1.05;font-weight:800;margin:0 0 14px;letter-spacing:-.01em}
-#map{height:100%;background:var(--water)}
+#flock{color-scheme:light;--ink:#1a1817;--soft:#5d5854;--line:#dcd7d1;--panel:#fff;--water:#dfe6ea;--go:#0d7680}
+body{margin:0}
+/* Everything is scoped to #flock and sized from its own box, so the map also works inside another site's layout. */
+#flock-box{container-type:inline-size;width:100%}
+#flock *{box-sizing:border-box;min-width:0}
+#flock{box-sizing:border-box;height:100vh;height:100dvh;min-height:480px;display:grid;grid-template-rows:minmax(0,1fr);text-align:left;grid-template-columns:330px minmax(0,1fr);background:var(--panel);color:var(--ink);font:15px/1.45 "Libre Franklin",system-ui,sans-serif}
+#panel{overflow-y:auto;padding:22px 20px 16px;border-right:1px solid var(--line)}
+#flock h1{color:inherit;font-size:29px;line-height:1.05;font-weight:800;margin:0 0 14px;letter-spacing:-.01em}
+#map{position:absolute;inset:0;background:var(--water)}
 .layer{border-top:1px solid var(--line);padding:6px 0 12px}
 .sw{display:flex;align-items:center;gap:12px;min-height:44px;font-weight:600;font-size:16px;cursor:pointer}
 .sw span{flex:1}
 .sw input{appearance:none;flex:none;width:46px;height:26px;margin:0;border-radius:13px;background:#a8a29c;position:relative;cursor:pointer;transition:background .15s}
 .sw input::after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .15s}
 .sw input:checked{background:var(--go)}.sw input:checked::after{transform:translateX(20px)}
-:focus-visible{outline:3px solid #0d768080;outline-offset:2px}
+#flock :focus-visible{outline:3px solid #0d768080;outline-offset:2px}
 .key{color:var(--soft);font-size:13px}
 .layer:not(:has(.sw input:checked)) .key{display:none}
 .ramp{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:2px}
@@ -29,29 +32,30 @@ h1{font-size:29px;line-height:1.05;font-weight:800;margin:0 0 14px;letter-spacin
 .opt{display:flex;align-items:center;gap:8px;min-height:36px;cursor:pointer;color:var(--ink)}
 .opt input{width:18px;height:18px;margin:0;accent-color:var(--go);flex:none}
 .dot{width:10px;height:10px;border-radius:50%;background:#ffc400;border:2px solid #1a1200;display:inline-block;margin-right:7px}
-label.go{display:block;border-top:1px solid var(--line);padding-top:14px;font-weight:600}
-select{display:block;width:100%;height:44px;margin-top:6px;padding:0 10px;font:16px "Libre Franklin",system-ui,sans-serif;color:var(--ink);background:#fff;border:1px solid #8d8680;border-radius:4px}
-footer{color:var(--soft);font-size:13px;padding-top:14px}footer a{color:inherit}
+#flock label.go{display:block;border-top:1px solid var(--line);padding-top:14px;font-weight:600}
+#flock select{display:block;width:100%;height:44px;margin-top:6px;padding:0 10px;font:16px "Libre Franklin",system-ui,sans-serif;color:var(--ink);background:#fff;border:1px solid #8d8680;border-radius:4px}
+#flock footer{color:var(--soft);font-size:13px;padding-top:14px}#flock footer a{color:inherit}
 #busy{position:absolute;left:50%;top:14px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:8px 14px;border-radius:4px;font-size:14px;z-index:3}
 #busy[hidden]{display:none}
-main{position:relative}
+#stage{position:relative;overflow:hidden}
 .maplibregl-popup-content{font:14px/1.4 "Libre Franklin",system-ui,sans-serif;color:var(--ink);padding:12px 14px;border-radius:4px;min-width:200px}
 .maplibregl-popup-close-button{width:32px;height:32px;font-size:20px}
 .pop h2{font-size:16px;margin:0 24px 4px 0}.pop p{margin:0 0 6px}.pop p:last-child{margin:0}
 #fold{display:none}
-@media(max-width:720px){
- body{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}
- main{order:-1}
- aside{max-height:52dvh;padding:10px 16px 12px;border-right:0;border-top:1px solid var(--line)}
- .top{display:flex;align-items:center;gap:10px}h1{font-size:20px;margin:0;flex:1}
+@container (max-width:720px){
+ #flock{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}
+ #stage{order:-1}
+ #panel{max-height:52dvh;padding:10px 16px 12px;border-right:0;border-top:1px solid var(--line)}
+ .top{display:flex;align-items:center;gap:10px}#flock h1{font-size:20px;margin:0;flex:1}
  #fold{display:block;height:44px;padding:0 14px;font:600 14px "Libre Franklin",system-ui,sans-serif;background:var(--ink);color:#fff;border:0;border-radius:4px}
- aside.shut>:not(.top){display:none}
+ #panel.shut>:not(.top){display:none}
 }
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
+@media(prefers-reduced-motion:reduce){#flock *,#flock *::before,#flock *::after{transition:none!important}}
 </style>
 </head>
 <body>
-<aside id="panel">
+<div id="flock-box"><div id="flock">
+<div id="panel">
   <div class="top"><h1>Flock cameras and the 2026 vote</h1><button id="fold" aria-expanded="true" aria-controls="panel">Hide layers</button></div>
 
   <div class="layer">
@@ -80,8 +84,9 @@ main{position:relative}
 
   <label class="go">Go to<select id="state"><option value="">Lower 48 states</option></select></label>
   <footer>Camera locations are a 2024 to 2026 snapshot, and some have since been removed. Sources: <a href="https://github.com/washingtonpost/data-flock-cameras">Washington Post</a>, © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL); House results from Wikipedia, December 13, 2026; U.S. Census Bureau; USDA Census of Agriculture.</footer>
-</aside>
-<main><div id="map" aria-label="Map of the United States"></div><div id="busy" role="status">Loading map</div></main>
+</div>
+<div id="stage"><div id="map" aria-label="Map of the United States"></div><div id="busy" role="status">Loading map</div></div>
+</div></div>
 
 <script src="vendor/maplibre-gl.js"></script>
 <script>
@@ -90,7 +95,7 @@ const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 const fmt = n => Number(n).toLocaleString('en-US');
 const LOWER48 = [[-125, 24.3], [-66.7, 49.6]];
-const phone = matchMedia('(max-width:720px)');
+const narrow = $('flock-box').clientWidth <= 720;
 
 // ---- colour scales -------------------------------------------------------
 // Margin = Democratic lead in points; negative means a Republican win.
@@ -226,7 +231,7 @@ $('state').addEventListener('change', e => {
 });
 const fold = shut => { $('panel').classList.toggle('shut', shut); $('fold').textContent = shut ? 'Layers' : 'Hide layers'; $('fold').setAttribute('aria-expanded', !shut); };
 $('fold').addEventListener('click', () => fold(!$('panel').classList.contains('shut')));
-if (phone.matches) fold(true);
+if (narrow) fold(true);
 new ResizeObserver(() => map.resize()).observe($('map'));
 
 // ---- what is here? -------------------------------------------------------

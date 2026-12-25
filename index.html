@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Flock cameras and the 2026 vote</title>
+<meta name="claude:search" content="Interactive map of the United States with four on/off layers: Flock license plate cameras, 2026 U.S. House results in blue and red, population density by census tract, and agricultural land by county. Zoom, tap a place for its numbers, or jump to a state.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&display=swap">
+<style>
+#flock{color-scheme:light;--ink:#1a1817;--soft:#5d5854;--line:#dcd7d1;--panel:#fff;--water:#dfe6ea;--go:#0d7680}
+body{margin:0}
+/* Everything is scoped to #flock and sized from its own box, so the map also works inside another site's layout. */
+#flock-box{container-type:inline-size;width:100%}
+#flock *{box-sizing:border-box;min-width:0}
+#flock{box-sizing:border-box;height:100vh;height:100dvh;min-height:480px;display:grid;grid-template-rows:minmax(0,1fr);text-align:left;grid-template-columns:330px minmax(0,1fr);background:var(--panel);color:var(--ink);font:15px/1.45 "Libre Franklin",system-ui,sans-serif}
+#panel{overflow-y:auto;padding:22px 20px 16px;border-right:1px solid var(--line)}
+#flock h1{color:inherit;font-size:29px;line-height:1.05;font-weight:800;margin:0 0 14px;letter-spacing:-.01em}
+#map{position:absolute;inset:0;background:var(--water)}
+.layer{border-top:1px solid var(--line);padding:6px 0 12px}
+.sw{display:flex;align-items:center;gap:12px;min-height:44px;font-weight:600;font-size:16px;cursor:pointer}
+.sw span{flex:1}
+.sw input{appearance:none;flex:none;width:46px;height:26px;margin:0;border-radius:13px;background:#a8a29c;position:relative;cursor:pointer;transition:background .15s}
+.sw input::after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .15s}
+.sw input:checked{background:var(--go)}.sw input:checked::after{transform:translateX(20px)}
+#flock :focus-visible{outline:3px solid #0d768080;outline-offset:2px}
+.key{color:var(--soft);font-size:13px}
+.layer:not(:has(.sw input:checked)) .key{display:none}
+.ramp{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:2px}
+.ramp i{display:block;height:14px}.ramp b{font-weight:400;padding-top:3px;white-space:nowrap}
+.ends{display:flex;justify-content:space-between;padding-top:3px}
+.opt{display:flex;align-items:center;gap:8px;min-height:36px;cursor:pointer;color:var(--ink)}
+.opt input{width:18px;height:18px;margin:0;accent-color:var(--go);flex:none}
+.dot{width:10px;height:10px;border-radius:50%;background:#ffc400;border:2px solid #1a1200;display:inline-block;margin-right:7px}
+#flock label.go{display:block;border-top:1px solid var(--line);padding-top:14px;font-weight:600}
+#flock select{display:block;width:100%;height:44px;margin-top:6px;padding:0 10px;font:16px "Libre Franklin",system-ui,sans-serif;color:var(--ink);background:#fff;border:1px solid #8d8680;border-radius:4px}
+#flock footer{color:var(--soft);font-size:13px;padding-top:14px}#flock footer a{color:inherit}
+#busy{position:absolute;left:50%;top:14px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:8px 14px;border-radius:4px;font-size:14px;z-index:3}
+#busy[hidden]{display:none}
+#stage{position:relative;overflow:hidden}
+.maplibregl-popup-content{font:14px/1.4 "Libre Franklin",system-ui,sans-serif;color:var(--ink);padding:12px 14px;border-radius:4px;min-width:200px}
+.maplibregl-popup-close-button{width:32px;height:32px;font-size:20px}
+.pop h2{font-size:16px;margin:0 24px 4px 0}.pop p{margin:0 0 6px}.pop p:last-child{margin:0}
+#fold{display:none}
+@container (max-width:720px){
+ #flock{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}
+ #stage{order:-1}
+ #panel{max-height:52dvh;padding:10px 16px 12px;border-right:0;border-top:1px solid var(--line)}
+ .top{display:flex;align-items:center;gap:10px}#flock h1{font-size:20px;margin:0;flex:1}
+ #fold{display:block;height:44px;padding:0 14px;font:600 14px "Libre Franklin",system-ui,sans-serif;background:var(--ink);color:#fff;border:0;border-radius:4px}
+ #panel.shut>:not(.top){display:none}
+}
+@media(prefers-reduced-motion:reduce){#flock *,#flock *::before,#flock *::after{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="flock-box"><div id="flock">
+<div id="panel">
+  <div class="top"><h1>Flock cameras and the 2026 vote</h1><button id="fold" aria-expanded="true" aria-controls="panel">Hide layers</button></div>
+
+  <div class="layer">
+    <label class="sw"><span>Flock cameras</span><input type="checkbox" role="switch" id="cams" checked></label>
+    <div class="key"><i class="dot"></i>One license plate camera
+      <label class="opt"><input type="checkbox" id="osm">Add 38,392 reported only by volunteers</label></div>
+  </div>
+
+  <div class="layer">
+    <label class="sw"><span>Voting results</span><input type="checkbox" role="switch" id="votes" checked></label>
+    <div class="key"><div class="ramp" id="voteKey"></div><div class="ends"><span>Democrat won by</span><span>Republican won by</span></div>
+      Points, U.S. House, November 2026, by district</div>
+  </div>
+
+  <div class="layer">
+    <label class="sw"><span>Population density</span><input type="checkbox" role="switch" id="density"></label>
+    <div class="key"><div class="ramp" id="densKey"></div>People per square mile, 2020. Zoom in for census tracts.</div>
+  </div>
+
+  <div class="layer">
+    <label class="sw"><span>Agricultural land</span><input type="checkbox" role="switch" id="farm"></label>
+    <div class="key"><div class="ramp" id="farmKey"></div>Share of each county's land, 2022
+      <label class="opt"><input type="radio" name="ag" id="agFarm" value="farm" checked>All farmland, pasture included</label>
+      <label class="opt"><input type="radio" name="ag" id="agCrop" value="crop">Cropland only</label></div>
+  </div>
+
+  <label class="go">Go to<select id="state"><option value="">Lower 48 states</option></select></label>
+  <footer>Camera locations are a 2024 to 2026 snapshot, and some have since been removed. Sources: <a href="https://github.com/washingtonpost/data-flock-cameras">Washington Post</a>, © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL); House results from Wikipedia, December 13, 2026; U.S. Census Bureau; USDA Census of Agriculture.</footer>
+</div>
+<div id="stage"><div id="map" aria-label="Map of the United States"></div><div id="busy" role="status">Loading map</div></div>
+</div></div>
+
+<script src="vendor/maplibre-gl.js"></script>
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+const fmt = n => Number(n).toLocaleString('en-US');
+const LOWER48 = [[-125, 24.3], [-66.7, 49.6]];
+const narrow = $('flock-box').clientWidth <= 720;
+
+// ---- colour scales -------------------------------------------------------
+// Margin = Democratic lead in points; negative means a Republican win.
+const VOTE = [['#b8322a', -30], ['#e08074', -10], ['#f3c3bb', 0], ['#bcd5ee', 10], ['#6fa3d6', 30], ['#1f5fa8', null]];
+const DENSITY = [[0, 0], [50, .13], [250, .27], [1000, .43], [5000, .6], [20000, .8]];      // [from, darkness]
+const FARM = [[10, 1.1], [25, 2.4], [50, 4], [75, 6.2]];                                     // [from %, stripe width]
+const step = (input, bands) => ['step', input, bands[0][1], ...bands.slice(1).flat()];
+const voteColor = ['step', ['get', 'm'], VOTE[0][0], ...VOTE.slice(1).flatMap(([c], i) => [VOTE[i][1], c])];
+const densColor = step(['get', 'd'], DENSITY.map(([a, o]) => [a, `rgba(22,18,30,${o})`]));
+
+function stripes(width) {
+  const s = 24, c = document.createElement('canvas'); c.width = c.height = s;
+  const g = c.getContext('2d'); g.strokeStyle = '#17703a'; g.lineWidth = width * 2; g.lineCap = 'square';
+  for (const o of [-s, 0, s]) { g.beginPath(); g.moveTo(o - 4, s + 4); g.lineTo(o + s + 4, -4); g.stroke(); }
+  return c;
+}
+$('voteKey').innerHTML = [...VOTE].reverse().map(([c], i) => `<div><i style="background:${c}"></i><b>${['30+', '10–30', '0–10', '0–10', '10–30', '30+'][i]}</b></div>`).join('');
+$('densKey').innerHTML = DENSITY.map(([a, o]) => `<div><i style="background:rgba(22,18,30,${o});box-shadow:inset 0 0 0 1px #0002"></i><b>${a >= 1000 ? a / 1000 + 'k' : a}${a === 20000 ? '+' : ''}</b></div>`).join('');
+$('farmKey').innerHTML = FARM.map(([a, w], i) => `<div><i style="background:url(${stripes(w).toDataURL()}) 0 0/12px;box-shadow:inset 0 0 0 1px #0002"></i><b>${a}${i < 3 ? '–' + FARM[i + 1][0] : '+'}%</b></div>`).join('');
+
+// ---- map -----------------------------------------------------------------
+const map = new maplibregl.Map({
+  container: 'map', bounds: LOWER48, fitBoundsOptions: { padding: 16 }, minZoom: 1.5, maxZoom: 16,
+  dragRotate: false, pitchWithRotate: false, attributionControl: false,
+  style: { version: 8, sources: {}, layers: [{ id: 'water', type: 'background', paint: { 'background-color': '#dfe6ea' } }] }
+});
+map.touchZoomRotate.disableRotation();
+map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
+map.addControl(new maplibregl.ScaleControl({ unit: 'imperial' }), 'bottom-right');
+
+let pending = 0;
+async function busy(text, job) {
+  pending++; $('busy').textContent = text; $('busy').hidden = false;
+  try { return await job(); }
+  catch (e) { console.error(e); $('busy').textContent = 'Could not load ' + text.replace(/^Loading /, '') + '. Reload to try again.'; pending = 99; }
+  finally { if (--pending === 0) $('busy').hidden = true; }
+}
+const load = async f => { const r = await fetch('data/' + f); if (!r.ok) throw Error(f + ' ' + r.status); return r; };
+const show = (ids, on) => ids.forEach(id => map.getLayer(id) && map.setLayoutProperty(id, 'visibility', on ? 'visible' : 'none'));
+const vis = on => ({ visibility: on ? 'visible' : 'none' });
+
+function camerasFromCsv(text) {
+  const features = [];
+  for (const line of text.trim().split('\n').slice(1)) {
+    const [x, y, t] = line.split(',');
+    features.push({ type: 'Feature', properties: { t: +t }, geometry: { type: 'Point', coordinates: [+x, +y] } });
+  }
+  return { type: 'FeatureCollection', features };
+}
+const camFilter = () => $('osm').checked ? null : ['<', ['get', 't'], 2];
+
+map.on('load', () => busy('Loading map', async () => {
+  const [districts, states, cams, cities] = await Promise.all([
+    load('districts.json').then(r => r.json()), load('states.json').then(r => r.json()),
+    load('cameras.csv').then(r => r.text()), load('cities.json').then(r => r.json())]);
+
+  map.addSource('districts', { type: 'geojson', data: districts });
+  map.addSource('states', { type: 'geojson', data: states });
+  map.addSource('cams', { type: 'geojson', data: camerasFromCsv(cams), maxzoom: 12, buffer: 32 });
+  map.addSource('cities', { type: 'geojson', data: { type: 'FeatureCollection', features: cities.map(([n, x, y, p]) => ({ type: 'Feature', properties: { n, p }, geometry: { type: 'Point', coordinates: [x, y] } })) } });
+
+  map.addLayer({ id: 'land', type: 'fill', source: 'states', paint: { 'fill-color': '#f4f1ec' } });
+  map.addLayer({ id: 'votes', type: 'fill', source: 'districts', layout: vis($('votes').checked), paint: { 'fill-color': voteColor } });
+  map.addLayer({ id: 'dline', type: 'line', source: 'districts', layout: vis($('votes').checked), paint: { 'line-color': '#fff', 'line-width': ['interpolate', ['linear'], ['zoom'], 3, .4, 8, 1.6] } });
+  map.addLayer({ id: 'sline', type: 'line', source: 'states', paint: { 'line-color': '#4a4540', 'line-width': ['interpolate', ['linear'], ['zoom'], 3, .6, 8, 1.8] } });
+  const r = add => ['interpolate', ['linear'], ['zoom'], 3, .7 + add * .35, 6, 1.5 + add * .7, 9, 3 + add, 13, 6 + add * 1.6];
+  const cam = (id, color, add) => map.addLayer({ id, type: 'circle', source: 'cams', layout: vis($('cams').checked), paint: { 'circle-radius': r(add), 'circle-color': color }, filter: camFilter() ?? ['has', 't'] });
+  cam('camRing', '#1a1200', 1); cam('camDot', '#ffc400', 0);
+  map.addLayer({ id: 'city', type: 'symbol', source: 'cities',
+    filter: ['>=', ['get', 'p'], ['step', ['zoom'], 1500000, 4, 600000, 5, 200000, 6, 50000, 7, 0]],
+    layout: { 'text-field': ['get', 'n'], 'text-font': ['Libre Franklin', 'Arial', 'sans-serif'], 'text-size': ['interpolate', ['linear'], ['zoom'], 3, 12, 8, 16], 'symbol-sort-key': ['-', 0, ['get', 'p']], 'text-padding': 4 },
+    paint: { 'text-color': '#1a1817', 'text-halo-color': '#ffffffee', 'text-halo-width': 1.6 } });
+
+  $('state').append(...states.features.map(f => [f.properties.n, f.properties.b]).sort((a, b) => a[0] < b[0] ? -1 : 1)
+    .map(([n, b]) => new Option(n, JSON.stringify(b))));
+  stateBoxes = states.features.map(f => f.properties);
+  await Promise.all([density(), farm()]);
+  await new Promise(done => map.once('idle', done));
+}));
+
+// County figures feed both the farmland layer and the zoomed-out density layer.
+const TRACT_ZOOM = 6.5;
+let countyJob;
+const needCounties = () => countyJob ??= busy('Loading county data', async () => {
+  map.addSource('counties', { type: 'geojson', data: await (await load('counties.json')).json() });
+  const put = (id, c) => map.addImage(id, c.getContext('2d').getImageData(0, 0, c.width, c.height), { pixelRatio: 2 });
+  put('farm-none', document.createElement('canvas')); FARM.forEach(([, w], i) => put('farm' + i, stripes(w)));
+  map.addLayer({ id: 'dens-county', type: 'fill', source: 'counties', maxzoom: TRACT_ZOOM, layout: vis(false), paint: { 'fill-color': densColor, 'fill-antialias': false } }, 'dline');
+  map.addLayer({ id: 'farm', type: 'fill', source: 'counties', layout: vis(false), paint: { 'fill-pattern': farmPaint(farmKey()) } }, 'dline');
+});
+
+// Zoomed in, density switches to census tracts, fetched one state at a time.
+let stateBoxes = [];
+const tracts = new Map();
+const densLayers = () => ['dens-county', ...[...tracts.keys()].map(f => 'dens-' + f)];
+async function density() {
+  const on = $('density').checked; show(densLayers(), on);
+  if (!on || !stateBoxes.length) return;
+  await needCounties(); show(densLayers(), $('density').checked);
+  if (map.getZoom() < TRACT_ZOOM) return;
+  const v = map.getBounds(), jobs = [];
+  for (const { f, b } of stateBoxes) {
+    if (tracts.has(f) || b[0] > v.getEast() || b[2] < v.getWest() || b[1] > v.getNorth() || b[3] < v.getSouth()) continue;
+    tracts.set(f, 1);
+    jobs.push(busy('Loading census tracts', async () => {
+      const id = 'dens-' + f;
+      map.addSource(id, { type: 'geojson', data: await (await load(`tracts/${f}.json`)).json(), maxzoom: 11, tolerance: .2 });
+      map.addLayer({ id, type: 'fill', source: id, minzoom: TRACT_ZOOM, layout: vis($('density').checked), paint: { 'fill-color': densColor, 'fill-antialias': false } }, 'farm');
+    }));
+  }
+  await Promise.all(jobs);
+}
+map.on('moveend', density);
+
+const farmPaint = key => ['step', ['coalesce', ['get', key], 0], 'farm-none', ...FARM.flatMap(([a], i) => [a, 'farm' + i])];
+const farmKey = () => $('agCrop').checked ? 'crop' : 'farm';
+async function farm() {
+  show(['farm'], $('farm').checked);
+  if (!$('farm').checked || !stateBoxes.length) return;
+  await needCounties(); show(['farm'], $('farm').checked);
+}
+
+// ---- controls ------------------------------------------------------------
+$('cams').addEventListener('change', e => show(['camRing', 'camDot'], e.target.checked));
+$('votes').addEventListener('change', e => show(['votes', 'dline'], e.target.checked));
+$('density').addEventListener('change', density);
+$('farm').addEventListener('change', farm);
+$('osm').addEventListener('change', () => ['camRing', 'camDot'].forEach(l => map.getLayer(l) && map.setFilter(l, camFilter())));
+for (const id of ['agFarm', 'agCrop']) $(id).addEventListener('change', () => map.getLayer('farm') && map.setPaintProperty('farm', 'fill-pattern', farmPaint(farmKey())));
+$('state').addEventListener('change', e => {
+  const b = e.target.value ? JSON.parse(e.target.value) : LOWER48.flat();
+  map.fitBounds(b, { padding: 24, animate: !matchMedia('(prefers-reduced-motion:reduce)').matches });
+});
+const fold = shut => { $('panel').classList.toggle('shut', shut); $('fold').textContent = shut ? 'Layers' : 'Hide layers'; $('fold').setAttribute('aria-expanded', !shut); };
+$('fold').addEventListener('click', () => fold(!$('panel').classList.contains('shut')));
+if (narrow) fold(true);
+new ResizeObserver(() => map.resize()).observe($('map'));
+
+// ---- what is here? -------------------------------------------------------
+const PARTY = { D: 'Democrat', R: 'Republican', O: 'other party' };
+const TIER = ['Seen in street-level imagery', 'Listed in Flock’s own or leaked data, not confirmed in imagery', 'Reported by OpenStreetMap volunteers only'];
+map.on('click', e => {
+  const at = (layer, pad = 0) => map.getLayer(layer) && map.getLayoutProperty(layer, 'visibility') !== 'none'
+    ? map.queryRenderedFeatures([[e.point.x - pad, e.point.y - pad], [e.point.x + pad, e.point.y + pad]], { layers: [layer] })[0]?.properties : null;
+  let html = '';
+  const v = at('votes'), c = map.getZoom() > 8 && at('camDot', 4), d = densLayers().map(l => at(l)).find(Boolean), f = at('farm');
+  if (v) {
+    const pct = x => x === '' || x == null ? '' : ` ${x}%`;
+    html += `<h2>${esc(v.name)}</h2><p>${esc(v.win)} (${PARTY[v.party]})${pct(v.wp)}` +
+      (v.opp ? `<br>${esc(v.opp)} (${PARTY[v.op]})${pct(v.opct)}` : '<br>No major opponent') +
+      `</p><p><b>${fmt(v.cams)}</b> cameras, ${v.rate} per 100,000 people` + ($('osm').checked ? `<br>${fmt(v.osm)} more reported only by volunteers` : '') + '</p>';
+  }
+  if (c) html += `<p><b>Camera here:</b> ${TIER[c.t]}</p>`;
+  if (d) html += `<p><b>${fmt(d.d)}</b> people per square mile in this ${'n' in d ? 'county' : 'tract'}</p>`;
+  if (f) html += `<p><b>${esc(f.n)}:</b> ${f.farm == null ? 'no USDA farmland figure' : `${f.farm}% farmland` + (f.crop == null ? '' : `, ${f.crop}% cropland`)}</p>`;
+  if (html) new maplibregl.Popup({ maxWidth: '290px' }).setLngLat(e.lngLat).setHTML(`<div class="pop">${html}</div>`).addTo(map);
+});
+map.on('mousemove', e => { map.getCanvas().style.cursor = 'pointer'; });
+window.flockMap = map;
+}
+</script>
+</body>
+</html>
