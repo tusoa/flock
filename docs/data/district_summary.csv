@@ -1,0 +1,437 @@
+district_id,winner,winner_party,winner_pct,runner_up,runner_up_party,runner_up_pct,cameras,cameras_osm_only,population_2020,cameras_per_100k
+AK-01,Nick Begich III,R,51.4,Bill Hill,O,48.6,0,4,733391,0.0
+AL-01,Jerry Carl,R,58.9,Clyde Jones Jr.,D,41.0,91,167,717754,12.7
+AL-02,Shomari Figures,D,53.7,Rhett Marques,R,46.1,470,139,717755,65.5
+AL-03,Mike Rogers,R,63.8,Lee McInnis,D,36.0,478,173,717754,66.6
+AL-04,Robert Aderholt,R,74.8,Amanda Pusczek,D,25.1,328,112,717754,45.7
+AL-05,Dale Strong,R,53.1,Andrew Sneed,D,46.8,246,79,717754,34.3
+AL-06,Gary Palmer,R,57.4,Maurice Mercer,D,42.5,815,145,717754,113.5
+AL-07,Terri Sewell,D,69.5,Ammie Akin,R,30.5,597,107,717754,83.2
+AR-01,Rick Crawford,R,65.4,Terri Green,D,31.0,201,103,752509,26.7
+AR-02,French Hill,R,50.8,Chris Jones,D,49.2,281,148,752710,37.3
+AR-03,Steve Womack,R,54.8,Robb Ryerse,D,41.5,126,138,753219,16.7
+AR-04,Bruce Westerman,R,65.5,James Russell,D,34.5,171,124,753086,22.7
+AZ-01,Amish Shah,D,52.4,Jay Feely,R,45.4,853,40,794611,107.3
+AZ-02,Eli Crane,R,49.6,Jonathan Nez,D,48.6,400,154,794612,50.3
+AZ-03,Yassamin Ansari,D,87.4,Alan Aversa,O,6.1,276,31,794612,34.7
+AZ-04,Greg Stanton,D,62.4,Zuhdi Jasser,R,35.2,417,55,794611,52.5
+AZ-05,Mark Lamb,R,51.7,Elizabeth Lee,D,48.3,312,84,794612,39.3
+AZ-06,JoAnna Mendoza,D,53.0,Juan Ciscomani,R,44.9,222,140,794611,27.9
+AZ-07,Adelita Grijalva,D,72.0,Daniel Butierez,R,28.0,289,79,794611,36.4
+AZ-08,Abraham Hamadeh,R,51.2,Bernadette Greene-Placentia,D,48.8,358,117,794610,45.1
+AZ-09,Paul Gosar,R,57.5,Dani Sterbinsky,D,42.5,415,148,794612,52.2
+CA-01,Mike McGuire,D,59.0,James Gallagher,R,41.0,395,188,765487,51.6
+CA-02,Jared Huffman,D,66.6,Robin Littau,R,33.4,220,97,765001,28.8
+CA-03,Ami Bera,D,58.8,Robb Tucker,R,41.2,438,116,763291,57.4
+CA-04,Eric Jones,D,52.5,Mike Thompson,D,47.5,406,123,758116,53.6
+CA-05,Tom McClintock,R,55.6,Michael Masuda,D,44.4,214,101,770847,27.8
+CA-06,Richard Pan,D,58.9,Kevin Kiley,O,41.1,402,88,757442,53.1
+CA-07,Doris Matsui,D,52.1,Mai Vang,D,47.9,245,82,758734,32.3
+CA-08,John Garamendi,D,73.6,Rudy Recile,R,26.4,929,147,764945,121.4
+CA-09,Josh Harder,D,67.3,John McBride,R,32.7,445,118,762401,58.4
+CA-10,Mark DeSaulnier,D,69.8,Jeff Frese,R,30.2,563,93,759118,74.2
+CA-11,Scott Wiener,D,53.3,Connie Chan,D,46.7,428,83,759192,56.4
+CA-12,Lateefah Simon,D,80.4,Jamie Joyce,D,19.6,937,64,758548,123.5
+CA-13,Adam Gray,D,62.9,Kevin Lincoln,R,37.1,205,63,758808,27.0
+CA-14,Aisha Wahab,D,57.6,Melissa Hernandez,D,42.4,531,120,760582,69.8
+CA-15,Kevin Mullin,D,80.0,Charles Hoelter,R,20.0,638,74,759058,84.1
+CA-16,Sam Liccardo,D,78.0,Peter Soulé,R,22.0,674,76,758780,88.8
+CA-17,Ro Khanna,D,72.8,Ritesh Tandon,R,27.2,476,70,758885,62.7
+CA-18,Zoe Lofgren,D,73.1,Shane Lewis,R,26.9,505,103,770826,65.5
+CA-19,Jimmy Panetta,D,72.1,Peter Coe Verbica,R,27.9,407,96,758545,53.7
+CA-20,Vince Fong,R,61.0,Sandra Van Scotter,D,39.0,330,79,762909,43.3
+CA-21,Jim Costa,D,65.1,Kyle Kirkland,R,34.9,179,70,756411,23.7
+CA-22,Randy Villegas,D,68.2,David Valadao,R,31.8,310,89,778145,39.8
+CA-23,Jay Obernolte,R,50.7,Tessa Lynn Hodge,D,49.3,249,110,769312,32.4
+CA-24,Salud Carbajal,D,66.6,Bob Smith,R,34.4,408,77,764734,53.4
+CA-25,Raul Ruiz,D,66.2,Joe Males,R,33.8,1103,191,763761,144.4
+CA-26,Jacqui Irwin,D,63.5,Sam Gallucci,R,36.5,318,57,758413,41.9
+CA-27,George T. Whitesides,D,64.2,Jason Gibbs,R,35.8,229,22,760129,30.1
+CA-28,Judy Chu,D,69.6,April Verlato,R,30.4,532,135,758019,70.2
+CA-29,Luz Rivas,D,57.3,Angelica Dueñas,D,42.7,107,18,757430,14.1
+CA-30,Laura Friedman,D,77.6,Scott Meyers,R,22.4,271,48,758223,35.7
+CA-31,Gil Cisneros,D,66.4,Eric Ching,R,33.6,640,79,758733,84.4
+CA-32,Brad Sherman,D,67.1,Larry Thompson,R,32.9,268,44,758634,35.3
+CA-33,Pete Aguilar,D,69.1,Stephanie Vargas,R,30.9,451,153,757177,59.6
+CA-34,Angela Gonzales-Torres,D,62.2,Jimmy Gomez,D,37.8,24,14,757694,3.2
+CA-35,Norma Torres,D,66.9,Mike Cargile,R,33.1,521,70,765081,68.1
+CA-36,Ted Lieu,D,73.0,Houston Brignano,R,27.0,339,78,758224,44.7
+CA-37,Sydney Kamlager-Dove,D,60.8,Samantha Mota,D,39.2,73,11,755317,9.7
+CA-38,Hilda Solis,D,67.5,Pedro Casas,R,32.5,428,79,757523,56.5
+CA-39,Mark Takano,D,69.5,Steve Manos,R,30.5,744,88,756504,98.3
+CA-40,Ken Calvert,R,52.5,Young Kim,R,47.5,552,124,758355,72.8
+CA-41,Linda Sánchez,D,67.6,Mitch Clemmons,R,32.4,227,45,757743,30.0
+CA-42,Robert Garcia,D,62.0,Brian Burley,R,38.0,250,50,757992,33.0
+CA-43,Maxine Waters,D,83.0,Cristian Morales,R,17.0,62,82,754875,8.2
+CA-44,Nanette Barragán,D,81.8,Genevieve Angel,R,18.2,63,42,757709,8.3
+CA-45,Derek Tran,D,61.0,Chuong Vo,R,39.0,313,46,758321,41.3
+CA-46,Lou Correa,D,71.6,David Pan,R,28.4,113,25,757683,14.9
+CA-47,Dave Min,D,58.6,Jenny Le Roux,R,41.4,451,119,759243,59.4
+CA-48,Marni von Wilpert,D,59.9,Jim Desmond,R,40.1,550,119,758048,72.6
+CA-49,Mike Levin,D,59.6,Armen Kurdian,R,40.4,258,60,758652,34.0
+CA-50,Scott Peters,D,63.8,Steve Cohen,R,36.2,136,63,759364,17.9
+CA-51,Sara Jacobs,D,66.3,Ricardo Cabrera,R,33.7,167,29,758012,22.0
+CA-52,Juan Vargas,D,71.9,Jeff Belle,R,28.1,307,49,761247,40.3
+CO-01,Melat Kiros,D,78.4,Christy Peterson,R,14.1,239,56,721714,33.1
+CO-02,Joe Neguse,D,74.7,Kelley Dennison,R,23.4,413,96,721720,57.2
+CO-03,Jeff Hurd,R,49.2,Dwayne Romero,D,47.5,180,177,721730,24.9
+CO-04,Eileen Laubacher,D,48.8,Lauren Boebert,R,47.9,448,125,721794,62.1
+CO-05,Jessica Killin,D,50.7,Jeff Crank,R,45.6,193,49,721714,26.7
+CO-06,Jason Crow,D,65.7,Jason Clark,R,31.1,604,65,721681,83.7
+CO-07,Brittany Pettersen,D,60.7,Tim Bennett,R,36.2,305,62,721697,42.3
+CO-08,Manny Rutinel,D,55.5,Gabe Evans,R,40.6,303,96,721664,42.0
+CT-01,Luke Bronin,D,67.3,Amy Chai,R,31.0,213,56,721189,29.5
+CT-02,Joe Courtney,D,62.3,George Austin,R,37.6,144,38,721188,20.0
+CT-03,Rosa DeLauro,D,61.2,Chris Lancia,R,35.6,68,58,721189,9.4
+CT-04,Jim Himes,D,65.6,Michael Goldstein,R,32.5,122,56,721189,16.9
+CT-05,Jahana Hayes,D,57.8,Chris Shea,R,42.1,109,21,721189,15.1
+DC-01,Robert White,D,87.3,Denise Rosado,R,6.3,94,28,689545,13.6
+DE-01,Sarah McBride,D,64.4,Joseph Arminio,R,35.6,421,107,989948,42.5
+FL-01,Jimmy Patronis,R,62.5,Gay Valimont,D,35.7,327,142,769221,42.5
+FL-02,Austin Rogers,R,52.1,Amanda Green,D,47.9,753,343,769221,97.9
+FL-03,Kat Cammack,R,55.1,Seth Harp,D,43.0,280,159,769221,36.4
+FL-04,Aaron Bean,R,50.2,LaShonda Holloway,D,48.1,402,124,769221,52.3
+FL-05,John Rutherford,R,56.4,Rachel Grage,D,43.6,366,124,769221,47.6
+FL-06,Randy Fine,R,58.9,Eric Yonce,D,39.9,326,129,769221,42.4
+FL-07,Ryan Elijah,R,49.7,Bale Dalton,D,49.2,334,95,769221,43.4
+FL-08,Mike Haridopolos,R,53.2,Jennifer Jenkins,D,46.8,245,96,769220,31.9
+FL-09,Darren Soto,D,50.3,Dan Green,R,49.7,342,114,769221,44.5
+FL-10,Maxwell Frost,D,,,,,201,60,769221,26.1
+FL-11,Joe Strada,R,52.9,James Pericola,D,46.0,251,76,769221,32.6
+FL-12,Gus Bilirakis,R,52.7,Kimberly Overman,D,46.0,203,73,769221,26.4
+FL-13,Anna Paulina Luna,R,49.5,Leela Gray,D,48.7,219,45,769221,28.5
+FL-14,Kathy Castor,D,51.2,Mike Beltran,R,45.9,191,125,769221,24.8
+FL-15,Laurel Lee,R,54.3,Robert People,D,45.7,195,70,769221,25.4
+FL-16,Sydney Gruters,R,51.2,Kelly Kirschner,D,47.0,258,144,769221,33.5
+FL-17,Greg Steube,R,58.4,Matthew Montavon,D,40.2,273,121,769221,35.5
+FL-18,Scott Franklin,R,50.3,Curtis Gibson,D,46.7,465,158,769221,60.5
+FL-19,Jim Schwartzel,R,61.1,Victor Arias,D,37.7,198,55,769221,25.7
+FL-20,Debbie Wasserman Schultz,D,74.4,Brent Andersen,R,21.7,235,99,769221,30.6
+FL-21,Brian Mast,R,53.9,James Martin,D,44.8,368,212,769221,47.8
+FL-22,Pia Dandiya,D,51.9,Casey Askar,R,48.1,352,118,769221,45.8
+FL-23,Lois Frankel,D,65.7,Deborah Adeimy,R,34.3,299,153,769221,38.9
+FL-24,Oliver Gilbert,D,80.7,Te Mayonna Brown,R,19.3,273,69,769221,35.5
+FL-25,Jared Moskowitz,D,51.3,Scott Singer,R,46.6,203,75,769221,26.4
+FL-26,Mario Díaz-Balart,R,49.9,Nicole Locklin,D,49.1,269,58,769221,35.0
+FL-27,María Elvira Salazar,R,50.2,Eliott Rodriguez,D,49.8,125,61,769221,16.3
+FL-28,Carlos A. Gimenez,R,52.9,Phil Ehr,D,45.7,95,47,769221,12.4
+GA-01,Jim Kingston,R,51.4,Amanda Hollowell,D,48.6,641,335,765137,83.8
+GA-02,Sanford Bishop,D,60.8,Matt Day,R,39.2,882,214,765137,115.3
+GA-03,Brian Jack,R,58.6,Maura Keller,D,41.4,926,313,765136,121.0
+GA-04,Hank Johnson,D,82.6,James Duffie,R,17.4,1975,296,765137,258.1
+GA-05,Nikema Williams,D,90.2,John Salvesen,R,9.8,2339,239,765137,305.7
+GA-06,Lucy McBath,D,80.9,Kevin Martin,R,19.1,2149,262,765136,280.9
+GA-07,Rich McCormick,R,56.2,Tony Kozycki,D,43.8,1161,215,765137,151.7
+GA-08,Austin Scott,R,60.4,Kelly Esti,D,39.6,698,228,765136,91.2
+GA-09,Andrew Clyde,R,59.3,Caitlyn Gegen,D,40.7,779,185,765135,101.8
+GA-10,Houston Gaines,R,53.6,Pam Delancy,D,46.4,970,280,765137,126.8
+GA-11,John Cowan,R,55.3,Chris Harden,D,44.6,828,229,765135,108.2
+GA-12,Rick Allen,R,52.1,Ceretta Smith,D,47.9,755,213,765136,98.7
+GA-13,Jasmine Clark,D,79.8,Jonathan Chavez,R,20.2,1080,183,765136,141.2
+GA-14,Clay Fuller,R,58.8,Shawn Harris,D,41.2,434,124,765136,56.7
+HI-01,Ed Case,D,71.8,Adriel Lam,R,22.9,7,16,726395,1.0
+HI-02,Jill Tokuda,D,66.5,Brenton Awa,R,33.5,9,40,728876,1.2
+IA-01,Christina Bohannan,D,53.0,Mariannette Miller-Meeks,R,43.4,186,100,797584,23.3
+IA-02,Lindsay James,D,49.5,Joe Mitchell,R,45.5,123,41,797589,15.4
+IA-03,Sarah Trone Garriott,D,53.5,Zach Nunn,R,46.2,263,70,797551,33.0
+IA-04,Chris McGowan,R,59.0,David Dawson,D,40.9,175,80,797645,21.9
+ID-01,Russ Fulcher,R,64.2,Kaylee Peterson,D,28.9,85,93,919553,9.2
+ID-02,Mike Simpson,R,51.7,Ellie Gilbreath,D,40.3,172,80,919553,18.7
+IL-01,Jonathan Jackson,D,72.5,Christian Maxwell,R,27.5,354,72,753677,47.0
+IL-02,Donna Miller,D,73.1,Michael Noack,R,26.9,607,126,753677,80.5
+IL-03,Delia Ramirez,D,77.6,Angel Oakley,R,22.4,238,56,753677,31.6
+IL-04,Patty García,D,71.4,Lupe Castillo,R,15.8,266,53,753677,35.3
+IL-05,Mike Quigley,D,77.3,Tommy Hanson,R,22.7,236,61,753677,31.3
+IL-06,Sean Casten,D,63.0,Niki Conforti,R,37.0,441,103,753677,58.5
+IL-07,La Shawn Ford,D,89.3,Chad Koppie,R,10.6,81,25,753677,10.7
+IL-08,Melissa Bean,D,64.4,Jennifer Davis,R,35.6,415,236,753677,55.1
+IL-09,Daniel Biss,D,77.0,John Elleson,R,23.0,259,62,753677,34.4
+IL-10,Brad Schneider,D,70.4,Carl Lambrecht,R,29.5,491,137,753677,65.1
+IL-11,Bill Foster,D,64.5,Jeff Walter,R,35.5,300,88,753677,39.8
+IL-12,Mike Bost,R,69.4,Julie Fortier,D,30.6,270,187,753677,35.8
+IL-13,Nikki Budzinski,D,63.0,Jeff Wilson,R,37.0,475,132,753677,63.0
+IL-14,Lauren Underwood,D,62.9,James Marter,R,37.1,466,165,753677,61.8
+IL-15,Mary Miller,R,66.7,Jennifer Todd,D,33.3,322,144,753677,42.7
+IL-16,Darin LaHood,R,58.6,Paul Nolley,D,41.4,511,177,753677,67.8
+IL-17,Eric Sorensen,D,60.3,Dillan Vancil,R,39.7,575,156,753676,76.3
+IN-01,Frank J. Mrvan,D,63.0,Barb Regnitz,R,37.0,404,134,753947,53.6
+IN-02,Rudy Yakym,R,51.2,Jamee Decio,D,46.1,371,168,753947,49.2
+IN-03,Marlin Stutzman,R,54.9,Kelly Thompson,D,45.1,204,122,753947,27.1
+IN-04,Jim Baird,R,54.2,Drew Cox,D,45.7,365,138,753947,48.4
+IN-05,J. D. Ford,D,51.7,Victoria Spartz,R,48.3,472,146,753947,62.6
+IN-06,Jefferson Shreve,R,55.1,Cinde Wirth,D,44.9,456,133,753949,60.5
+IN-07,André Carson,D,77.0,Patrick McAuley,R,20.4,624,157,753949,82.8
+IN-08,Mark Messmer,R,55.2,Mary Allen,D,44.8,373,206,753947,49.5
+IN-09,Erin Houchin,R,54.1,Brad Meyer,D,43.5,326,148,753948,43.2
+KS-01,Tracey Mann,R,59.2,Lauren Reinhold,D,38.1,231,176,734470,31.5
+KS-02,Derek Schmidt,R,51.1,Don Coover,D,45.2,244,108,734470,33.2
+KS-03,Sharice Davids,D,59.6,Eric Jenkins,R,38.3,113,64,734470,15.4
+KS-04,Ron Estes,R,53.3,Katy Tyndell,D,44.3,777,192,734470,105.8
+KY-01,James Comer,R,67.6,Drew Williams,D,32.4,252,85,750973,33.6
+KY-02,Brett Guthrie,R,62.8,Megan Wingfield,D,35.1,297,117,750972,39.5
+KY-03,Morgan McGarvey,D,70.3,Maria Rodriquez,R,29.7,738,163,750973,98.3
+KY-04,Ed Gallrein,R,54.2,Melissa Strange,D,40.8,228,102,750973,30.4
+KY-05,Hal Rogers,R,71.2,Ned Pillersdorf,D,25.3,54,42,750973,7.2
+KY-06,Zach Dembo,D,52.7,Ralph Alvarado,R,43.3,414,91,750972,55.1
+LA-01,Steve Scalise,R,60.7,Lauren Jewett,D,34.0,470,76,776249,60.5
+LA-02,Troy Carter,D,79.9,Peter Williams,R,15.1,351,72,776248,45.2
+LA-03,Clay Higgins,R,55.0,John Day,D,20.9,292,64,776355,37.6
+LA-04,Mike Johnson,R,58.5,Conrad Cable,D,23.0,183,163,776337,23.6
+LA-05,Gabe Firment,R,57.9,Patricia Moore,D,42.1,148,87,776285,19.1
+LA-06,Blake Miguez,R,56.3,Chauna Banks,D,43.7,534,143,776283,68.8
+MA-01,Richard Neal,D,65.0,Nadia Milleron,O,34.2,113,54,781103,14.5
+MA-02,Jim McGovern,D,97.7,,,,60,40,781101,7.7
+MA-03,Lori Trahan,D,67.3,Gary Grossi,R,30.1,156,53,781102,20.0
+MA-04,Jake Auchincloss,D,66.5,Thomas Stalcup,R,33.1,146,48,781103,18.7
+MA-05,Katherine Clark,D,97.8,,,,134,12,781101,17.2
+MA-06,Dan Koh,D,63.4,Micah Jones,R,36.5,118,37,781101,15.1
+MA-07,Ayanna Pressley,D,97.3,,,,80,19,781102,10.2
+MA-08,Stephen Lynch,D,69.7,Robert Burke,R,26.3,223,76,781102,28.5
+MA-09,Bill Keating,D,60.9,Tyler MacAllister,R,39.0,88,31,781102,11.3
+MD-01,Andy Harris,R,52.1,Dan Schwartz,D,47.7,71,67,772748,9.2
+MD-02,Johnny Olszewski,D,65.0,Dave Wallace,R,34.8,80,20,770906,10.4
+MD-03,Sarah Elfreth,D,67.7,Berney Flowers,R,32.0,211,52,771733,27.3
+MD-04,Glenn Ivey,D,89.3,George McDermott,R,5.9,140,41,770577,18.2
+MD-05,Adrian Boafo,D,70.7,Chris Chaffee,R,28.6,123,34,774641,15.9
+MD-06,April McClain Delaney,D,59.3,Robin Ficker,R,37.6,65,27,777845,8.4
+MD-07,Kweisi Mfume,D,85.1,Scott Collier,R,14.5,55,12,767247,7.2
+MD-08,Jamie Raskin,D,83.5,Cheryl Riley,R,14.6,38,22,771527,4.9
+ME-01,Chellie Pingree,D,66.0,Ronald Russell,R,34.0,17,10,681179,2.5
+ME-02,Paul LePage,R,50.8,Matthew Dunlap,D,49.2,17,15,681180,2.5
+MI-01,Jack Bergman,R,53.8,Callie Barr,D,44.2,75,36,775375,9.7
+MI-02,John Moolenaar,R,61.5,Ben Ambrose,D,37.0,46,47,774997,5.9
+MI-03,Hillary Scholten,D,57.2,Terri DeBoer,R,41.4,266,89,775414,34.3
+MI-04,Sean McCann,D,50.1,Bill Huizenga,R,48.3,260,88,774600,33.6
+MI-05,Tim Walberg,R,59.1,Christian Vukasovich,D,38.6,195,89,774544,25.2
+MI-06,Debbie Dingell,D,67.5,Heather Smiley,R,30.3,168,31,775273,21.7
+MI-07,William Lawrence,D,51.0,Tom Barrett,R,47.7,81,26,775238,10.4
+MI-08,Kristen McDonald Rivet,D,55.5,Thomas Smith,R,41.9,334,82,775229,43.1
+MI-09,Lisa McClain,R,62.6,Ray Pooley,D,34.7,193,25,774962,24.9
+MI-10,Christina Hines,D,52.4,Mike Bouchard Jr.,R,45.3,239,30,775218,30.8
+MI-11,Jeremy Moss,D,60.9,Ethan Baker,R,36.8,333,62,775568,42.9
+MI-12,Rashida Tlaib,D,76.0,James Hooper,R,21.2,345,83,775247,44.5
+MI-13,Donavan McKinney,D,76.5,T.&nbsp;P. Nykoriak,R,19.8,515,83,775666,66.4
+MN-01,Jake Johnson,D,50.0,Brad Finstad,R,49.9,38,14,713311,5.3
+MN-02,Matt Little,D,57.1,Eric Pratt,R,42.8,130,205,713312,18.2
+MN-03,Kelly Morrison,D,64.0,Tyler Bass,R,35.8,304,97,713311,42.6
+MN-04,Betty McCollum,D,73.1,Paul Wikstrom,R,26.8,139,122,713312,19.5
+MN-05,Ilhan Omar,D,76.5,John Nagel,R,16.2,170,72,713312,23.8
+MN-06,Tom Emmer,R,55.7,Doug Chapin,D,44.2,99,66,713312,13.9
+MN-07,Michelle Fischbach,R,64.9,Erik Osberg,D,35.0,37,64,713312,5.2
+MN-08,Pete Stauber,R,53.0,Trina Swanson,D,46.9,123,91,713312,17.2
+MO-01,Wesley Bell,D,81.5,Paul Berry,R,13.9,468,119,769364,60.8
+MO-02,Fred Wellman,D,51.2,Ann Wagner,R,46.2,498,87,769364,64.7
+MO-03,Bob Onder,R,52.9,Bethany Mann,D,44.4,399,89,769364,51.9
+MO-04,Mark Alford,R,61.5,Jordan Herrera,D,35.6,310,149,769364,40.3
+MO-05,Emanuel Cleaver,D,69.6,Rick Brattin,R,28.1,201,112,769364,26.1
+MO-06,Chris Stigall,R,58.6,Josh Smead,D,39.0,235,150,769364,30.5
+MO-07,Eric Burlison,R,62.2,Missi Hesketh,D,35.4,248,70,769365,32.2
+MO-08,Jason Smith,R,67.7,Chris Reichard,D,29.2,260,91,769364,33.8
+MS-01,Trent Kelly,R,58.0,Cliff Johnson,D,40.6,328,132,740319,44.3
+MS-02,Bennie Thompson,D,67.9,Ron Eller,R,29.7,201,130,740319,27.2
+MS-03,Michael Guest,R,57.3,Michael Chiaradio,D,41.5,295,119,740320,39.8
+MS-04,Mike Ezell,R,60.8,Jeffrey Hulum III,D,36.1,187,115,740321,25.3
+MT-01,Sam Forstag,D,50.5,Aaron Flint,R,46.6,28,4,542112,5.2
+MT-02,Troy Downing,R,58.1,Brian Miller,D,32.3,25,36,542113,4.6
+NC-01,Don Davis,D,50.1,Laurie Buckhout,R,46.7,293,3,745671,39.3
+NC-02,Deborah Ross,D,75.1,Eugene Douglass,R,23.5,206,0,745670,27.6
+NC-03,Raymond Smith Jr.,D,49.4,Greg Murphy,R,49.3,118,0,745670,15.8
+NC-04,Valerie Foushee,D,79.1,Max Ganorkar,R,18.9,190,0,745671,25.5
+NC-05,Chuck Hubbard,D,48.7,Virginia Foxx,R,48.6,180,2,745671,24.1
+NC-06,Cyril Jefferson,D,51.2,Addison McDowell,R,48.8,152,0,745671,20.4
+NC-07,David Rouzer,R,49.9,Kimberly Hardy,D,49.1,149,0,745671,20.0
+NC-08,Mark Harris,R,50.4,Colby Watson,D,48.7,372,0,745671,49.9
+NC-09,Richard Ojeda,D,51.2,Richard Hudson,R,48.9,136,0,745671,18.2
+NC-10,Pat Harrigan,R,49.6,Ashley Bell,D,48.8,305,0,745670,40.9
+NC-11,Jamie Ager,D,57.1,Jennifer Balkcom,R,41.3,246,1,745670,33.0
+NC-12,Alma Adams,D,81.2,Jack Codiga,R,18.8,234,0,745670,31.4
+NC-13,Paul Barringer,D,50.6,Brad Knott,R,48.0,231,0,745670,31.0
+NC-14,LaKesha Womack,D,51.1,Tim Moore,R,48.9,380,0,745671,51.0
+ND-01,Julie Fedorchak,R,57.3,Trygve Hammer,D,36.6,102,56,779094,13.1
+NE-01,Mike Flood,R,49.7,Chris Backemeyer,D,46.8,38,39,653822,5.8
+NE-02,Denise Powell,D,56.8,Brinker Harding,R,40.6,95,22,653847,14.5
+NE-03,Adrian Smith,R,71.0,Becky Stille,D,20.0,232,133,653835,35.5
+NH-01,Stefany Shaheen,D,56.9,Anthony DiLorenzo,R,42.9,4,0,688764,0.6
+NH-02,Maggie Goodlander,D,58.8,Lily Tang Williams,R,38.8,0,0,688765,0.0
+NJ-01,Donald Norcross,D,70.6,Damon Galdo,R,29.4,149,0,771744,19.3
+NJ-02,Zack Mullock,D,51.1,Jeff Van Drew,R,47.8,55,0,779056,7.1
+NJ-03,Herb Conaway,D,62.9,Michael McGuire,R,35.1,84,0,778024,10.8
+NJ-04,Chris Smith,R,58.9,Rachel Peace,D,41.1,57,0,772969,7.4
+NJ-05,Josh Gottheimer,D,62.6,Sean Kirrane,R,34.4,26,0,773218,3.4
+NJ-06,Frank Pallone,D,69.7,Hillary Herzig,R,30.3,279,0,773768,36.1
+NJ-07,Rebecca Bennett,D,57.6,Thomas Kean Jr.,R,40.9,202,0,774294,26.1
+NJ-08,Rob Menendez,D,88.6,Craig Honts,O,4.3,106,0,772366,13.7
+NJ-09,Nellie Pou,D,67.0,Rosie Pino,R,31.5,19,0,772060,2.5
+NJ-10,LaMonica McIver,D,84.8,Carmen Bucco,R,15.2,85,0,773536,11.0
+NJ-11,Analilia Mejia,D,61.2,Joe Hathaway,R,37.9,60,0,773263,7.8
+NJ-12,Adam Hamawy,D,70.7,Gregg Mele,R,27.8,137,0,774696,17.7
+NM-01,Melanie Stansbury,D,63.6,Didi Okpareke,R,36.4,163,0,705832,23.1
+NM-02,Gabe Vasquez,D,58.8,Greg Cunningham,R,41.2,198,2,705846,28.1
+NM-03,Teresa Leger Fernández,D,61.7,Martin Zamora,R,38.3,205,2,705844,29.0
+NV-01,Dina Titus,D,59.3,Carrie Buck,R,37.6,196,40,773758,25.3
+NV-02,Teresa Benitez-Thompson,D,50.4,David Flippo,R,44.1,179,151,777417,23.0
+NV-03,Susie Lee,D,59.6,Martin O'Donnell,R,38.0,239,41,775299,30.8
+NV-04,Steven Horsford,D,60.5,Cody Whipple,R,37.6,164,63,778140,21.1
+NY-01,Nick LaLota,R,50.6,Chris Gallant,D,49.3,179,59,776971,23.0
+NY-02,Andrew Garbarino,R,51.1,Patrick Halpin,D,48.8,70,35,776971,9.0
+NY-03,Tom Suozzi,D,55.1,Mike LiPetri,R,44.6,175,86,776971,22.5
+NY-04,Laura Gillen,D,56.4,Jeanine Driscoll,R,43.2,123,54,776971,15.8
+NY-05,Gregory Meeks,D,80.6,George Marsh,R,19.1,10,6,776971,1.3
+NY-06,Grace Meng,D,68.9,Joseph Chou,R,30.3,4,4,776972,0.5
+NY-07,Claire Valdez,D,83.7,Melvin Rivera,R,14.6,9,5,776972,1.2
+NY-08,Hakeem Jeffries,D,78.9,Lewis Mizrahi,R,19.8,14,7,776971,1.8
+NY-09,Yvette Clarke,D,82.1,Joel Azumah,R,17.0,1,1,776971,0.1
+NY-10,Brad Lander,D,83.4,Jennifer Moore,R,15.7,7,1,776972,0.9
+NY-11,Nicole Malliotakis,R,55.6,Mike DeCillis,D,44.3,20,17,776971,2.6
+NY-12,Micah Lasher,D,77.1,Caroline Shinkle,R,20.0,4,1,776971,0.5
+NY-13,Darializa Avila Chevalier,D,87.6,Jomo Williams,R,11.3,0,3,776971,0.0
+NY-14,Alexandria Ocasio-Cortez,D,78.4,Diamant Hysenaj,R,21.4,8,3,776970,1.0
+NY-15,Ritchie Torres,D,76.7,Stylo Sapaskis,R,10.6,1,4,776971,0.1
+NY-16,George Latimer,D,75.8,Joseph Cinquemani,R,23.9,27,25,776972,3.5
+NY-17,Cait Conley,D,53.0,Mike Lawler,R,46.9,53,10,776971,6.8
+NY-18,Pat Ryan,D,63.2,Jackie Auringer,R,36.7,317,111,776971,40.8
+NY-19,Josh Riley,D,57.9,Peter Oberacker,R,42.0,185,52,776971,23.8
+NY-20,Paul Tonko,D,63.9,Ralph Ambrosio,R,36.1,216,64,776971,27.8
+NY-21,Anthony Constantino,R,50.6,Blake Gendebien,D,49.2,29,43,776971,3.7
+NY-22,John Mannion,D,58.7,Kailee Buller,R,41.2,184,43,776971,23.7
+NY-23,Nick Langworthy,R,60.1,Aaron Gies,D,39.9,100,76,776971,12.9
+NY-24,Claudia Tenney,R,60.1,Alissa Ellman,D,39.8,41,64,776971,5.3
+NY-25,Joseph Morelle,D,63.2,Virginia McIntyre,R,36.5,22,27,776971,2.8
+NY-26,Tim Kennedy,D,66.2,Dennis Hannon,R,33.7,168,56,776971,21.6
+OH-01,Greg Landsman,D,54.7,Eric Conroy,R,42.6,483,148,786630,61.4
+OH-02,David Taylor,R,64.1,Jennifer Mazzuckelli,D,35.9,203,85,786629,25.8
+OH-03,Joyce Beatty,D,77.5,Cleophus Dulaney,R,22.5,495,86,786630,62.9
+OH-04,Jim Jordan,R,64.4,Joshua Kolasinski,D,31.3,373,124,786630,47.4
+OH-05,Bob Latta,R,54.3,Brian Shaver,D,42.8,351,125,786630,44.6
+OH-06,Michael Rulli,R,60.3,Elizabeth Kirtley,D,39.7,244,83,786630,31.0
+OH-07,Brian Poindexter,D,55.0,Max Miller,R,45.0,526,192,786630,66.9
+OH-08,Warren Davidson,R,51.9,Vanessa Enoch,D,48.1,678,181,786630,86.2
+OH-09,Marcy Kaptur,D,53.2,Derek Merrin,R,46.7,495,131,786630,62.9
+OH-10,Kristina Knickerbocker,D,49.6,Mike Turner,R,47.4,540,164,786629,68.6
+OH-11,Shontel Brown,D,83.6,Mike Kirchner,R,16.4,916,134,786630,116.4
+OH-12,Troy Balderson,R,59.3,Jerrad Christian,D,40.7,441,172,786630,56.1
+OH-13,Emilia Sykes,D,60.2,Carey Coleman,R,38.2,502,114,786630,63.8
+OH-14,David Joyce,R,54.9,Maria Jukic,D,45.1,382,103,786630,48.6
+OH-15,Don Leonard,D,52.2,Mike Carey,R,44.9,415,196,786630,52.8
+OK-01,Mark Tedford,R,52.3,John Croisant,D,47.7,503,91,791871,63.5
+OK-02,Josh Brecheen,R,68.0,Brandon Wade,D,29.0,153,80,791871,19.3
+OK-03,Frank Lucas,R,64.0,Suzie Byrd,D,36.0,144,86,791871,18.2
+OK-04,Tom Cole,R,57.6,Mitchell Jacob,D,39.5,222,104,791870,28.0
+OK-05,Stephanie Bice,R,49.5,Jena Nelson,D,48.2,266,106,791870,33.6
+OR-01,Suzanne Bonamici,D,71.3,Barbara Kahl,R,28.5,29,15,706209,4.1
+OR-02,Cliff Bentz,R,61.4,Chris Beck,D,38.5,118,60,706209,16.7
+OR-03,Maxine Dexter,D,77.5,Loran Ayles,R,22.3,44,25,706209,6.2
+OR-04,Val Hoyle,D,53.6,Monique DeSpain,R,42.8,65,36,706208,9.2
+OR-05,Janelle Bynum,D,53.9,Patti Adair,R,43.8,36,35,706209,5.1
+OR-06,Andrea Salinas,D,58.4,David Russ,R,41.4,32,18,706212,4.5
+PA-01,Bob Harvie,D,52.9,Brian Fitzpatrick,R,47.1,48,39,764866,6.3
+PA-02,Brendan Boyle,D,80.9,Jessica Arriaga,R,19.1,26,21,764865,3.4
+PA-03,Chris Rabb,D,93.6,Dennis Mahoney,O,6.4,12,10,764864,1.6
+PA-04,Madeleine Dean,D,67.3,Aurora Stuski,R,32.7,59,45,764865,7.7
+PA-05,Mary Gay Scanlon,D,72.2,Nicholas Manganaro,R,27.8,80,22,764866,10.5
+PA-06,Chrissy Houlahan,D,64.5,Marty Young,R,35.5,27,19,764864,3.5
+PA-07,Bob Brooks,D,56.3,Ryan Mackenzie,R,43.7,204,107,764865,26.7
+PA-08,Paige Cognetti,D,54.5,Rob Bresnahan,R,45.5,172,99,764866,22.5
+PA-09,Dan Meuser,R,61.5,Rachel Wallace,D,38.5,38,28,764864,5.0
+PA-10,Janelle Stelson,D,55.2,Scott Perry,R,44.8,48,53,764864,6.3
+PA-11,Lloyd Smucker,R,55.4,Nancy Mannion,D,44.6,17,16,764864,2.2
+PA-12,Summer Lee,D,65.7,James Hayes,R,34.3,49,106,764864,6.4
+PA-13,John Joyce,R,67.4,Beth Farnham,D,32.6,40,26,764864,5.2
+PA-14,Guy Reschenthaler,R,57.4,Alan Bradstock,D,42.6,32,41,764866,4.2
+PA-15,Glenn Thompson,R,63.8,Ray Bilger,D,36.2,48,27,764864,6.3
+PA-16,Mike Kelly,R,53.8,Justin Wagner,D,46.2,66,66,764865,8.6
+PA-17,Chris Deluzio,D,63.0,Tony Guy,R,37.0,66,90,764864,8.6
+RI-01,Gabe Amo,D,68.6,Kellie Keenan,R,27.5,177,65,548078,32.3
+RI-02,Seth Magaziner,D,61.9,Vic Mellor,R,37.8,113,53,549301,20.6
+SC-01,Nancy Lacore,D,49.7,Jenny Costa Honeycutt,R,48.6,277,0,731203,37.9
+SC-02,Joe Wilson,R,49.8,Zyon Khalifa,D,48.8,161,0,731203,22.0
+SC-03,Sheri Biggs,R,63.7,Eunice Lehmacher,D,34.4,320,0,731204,43.8
+SC-04,William Timmons,R,51.7,Courtney McClain,D,45.7,245,0,731204,33.5
+SC-05,Wes Climer,R,52.8,Mallory Dittmer,D,47.1,444,0,731204,60.7
+SC-06,Jim Clyburn,D,69.3,John Peterson,R,30.6,283,0,731204,38.7
+SC-07,Russell Fry,R,56.7,John Vincent,D,43.2,361,0,731203,49.4
+SD-01,Marty Jackley,R,64.0,Nikki Gronli,D,36.0,120,68,886667,13.5
+TN-01,Diana Harshbarger,R,67.4,Kristi Burke,D,29.5,344,202,767871,44.8
+TN-02,Tim Burchett,R,57.7,Michaela Barnett,D,41.2,263,109,767871,34.3
+TN-03,Chuck Fleischmann,R,57.6,Anna Golladay,D,40.2,198,101,767871,25.8
+TN-04,Victoria Broderick,D,48.9,Scott DesJarlais,R,48.7,307,130,767871,40.0
+TN-05,Charlie Hatcher,R,51.7,Chaz Molder,D,46.7,403,87,767871,52.5
+TN-06,Johnny Garrett,R,50.8,Mike Croley,D,47.5,362,104,767871,47.1
+TN-07,Matt Van Epps,R,50.3,Darden Copeland,D,48.1,387,179,767871,50.4
+TN-08,David Kustoff,R,51.6,Heidi Kuhn,D,46.4,1067,221,767871,139.0
+TN-09,Brent Taylor,R,49.6,Justin Pearson,D,48.5,477,182,767872,62.1
+TX-01,Nathaniel Moran,R,69.0,Yolanda Prince,D,31.0,153,166,766987,19.9
+TX-02,Steve Toth,R,51.0,Shaun Finnie,D,49.0,591,128,766987,77.1
+TX-03,Keith Self,R,52.7,Evan Hunt,D,47.3,292,197,766987,38.1
+TX-04,Pat Fallon,R,55.9,Jason Pearce,D,44.1,543,192,766987,70.8
+TX-05,Lance Gooden,R,51.5,Chelsey Hockett,D,48.5,539,181,766987,70.3
+TX-06,Jake Ellzey,R,52.2,Danny Minton,D,47.8,305,120,766987,39.8
+TX-07,Lizzie Fletcher,D,70.9,Alexander Hale,R,27.5,763,66,766987,99.5
+TX-08,Jessica Steinmann,R,53.2,Laura Jones,D,46.8,572,173,766987,74.6
+TX-09,Leticia Gutierrez,D,57.6,Alex Mealer,R,42.4,587,104,766987,76.5
+TX-10,Chris Gober,R,53.7,Caitlin Rourk,D,46.3,301,215,766987,39.2
+TX-11,August Pfluger,R,59.5,Claire Reynolds,D,40.5,453,142,766987,59.1
+TX-12,Craig Goldman,R,53.1,Angela Rodriguez Prilliman,D,46.9,471,128,766987,61.4
+TX-13,Ronny Jackson,R,65.2,Mark Nair,D,34.8,405,216,766987,52.8
+TX-14,Randy Weber,R,54.0,Thurman Bartie,D,46.0,624,215,766987,81.4
+TX-15,Bobby Pulido,D,62.3,Monica De La Cruz,R,37.7,121,151,766987,15.8
+TX-16,Veronica Escobar,D,70.8,Adam Bauman,R,29.2,194,58,766987,25.3
+TX-17,Pete Sessions,R,53.6,Casey Shepard,D,46.4,197,192,766987,25.7
+TX-18,Christian Menefee,D,86.0,Ronald Whitfield,R,14.0,891,68,766987,116.2
+TX-19,Tom Sell,R,69.4,Kyle Rable,D,30.6,200,175,766987,26.1
+TX-20,Joaquin Castro,D,77.6,Edgardo Rafael Baez,R,22.4,108,37,766987,14.1
+TX-21,Mark Teixeira,R,54.5,Kristin Hook,D,45.5,338,162,766987,44.1
+TX-22,Trever Nehls,R,51.8,Marquette Greene-Scott,D,48.2,803,133,766987,104.7
+TX-23,Katy Padilla Stout,D,52.2,Brandon Herrera,R,43.9,241,228,766987,31.4
+TX-24,Beth Van Duyne,R,53.4,Kevin Burge,D,46.6,600,109,766987,78.2
+TX-25,Roger Williams,R,53.7,Dione Sims,D,46.3,354,130,766987,46.2
+TX-26,Brandon Gill,R,54.5,Steven Shook,D,44.2,593,127,766987,77.3
+TX-27,Michael Cloud,R,51.1,Tanya Lloyd,D,48.8,281,208,766987,36.6
+TX-28,Henry Cuellar,D,65.8,Tano Tijerina,R,29.6,217,229,766987,28.3
+TX-29,Sylvia Garcia,D,79.9,Martha Fierro,R,20.1,678,69,766987,88.4
+TX-30,Frederick Haynes III,D,82.6,Everett Jackson,R,17.4,644,103,766987,84.0
+TX-31,John Carter,R,53.8,Justin Early,D,44.9,280,248,766987,36.5
+TX-32,Jace Yarbrough,R,51.4,Dan Barrios,D,48.6,402,211,766987,52.4
+TX-33,Colin Allred,D,78.6,Patrick Gillespie,R,21.4,581,151,766987,75.8
+TX-34,Vicente Gonzalez,D,55.6,Eric Flores,R,39.8,129,97,766987,16.8
+TX-35,Johnny Garcia,D,55.5,Carlos De La Cruz,R,44.5,394,145,766987,51.4
+TX-36,Brian Babin,R,53.5,Rhonda Hart,D,46.5,782,198,766987,102.0
+TX-37,Greg Casar,D,83.8,Lauren Peña,R,16.2,205,108,766987,26.7
+TX-38,Jon Bonck,R,51.5,Melissa McDonough,D,47.3,968,154,766986,126.2
+UT-01,Ben McAdams,D,70.5,Riley Owen,R,25.7,66,158,817904,8.1
+UT-02,Blake Moore,R,49.7,Peter Crosby,D,42.6,179,92,817904,21.9
+UT-03,Celeste Maloy,R,56.4,Kent Udell,D,35.9,142,124,817904,17.4
+UT-04,Mike Kennedy,R,53.1,Jonny Larsen,D,39.3,115,89,817904,14.1
+VA-01,Shannon Taylor,D,51.3,Rob Wittman,R,48.4,310,62,784256,39.5
+VA-02,Elaine Luria,D,53.3,Jen Kiggans,R,44.3,316,221,785438,40.2
+VA-03,Bobby Scott,D,72.9,Edwin Rivera,R,23.6,644,85,779587,82.6
+VA-04,Jennifer McClellan,D,72.6,Robert Murray,R,25.8,515,99,787373,65.4
+VA-05,John McGuire,R,49.9,Tom Perriello,D,48.3,225,70,788614,28.5
+VA-06,Ben Cline,R,55.0,Beth Macy,D,44.8,211,142,783180,26.9
+VA-07,Eugene Vindman,D,60.0,Doug Ollivant,R,37.4,135,50,783688,17.2
+VA-08,Don Beyer,D,79.5,Tony Sabio,R,17.8,245,85,784093,31.2
+VA-09,Morgan Griffith,R,65.3,Joy Powers,D,34.5,251,116,786392,31.9
+VA-10,Suhas Subramanyam,D,61.7,Dave Beckwith,R,36.3,102,59,784275,13.0
+VA-11,James Walkinshaw,D,74.3,Arthur Purves,R,24.1,218,59,784497,27.8
+VT-01,Becca Balint,D,65.2,Gerald Malloy,R,30.9,13,7,643077,2.0
+WA-01,Suzan DelBene,D,67.5,Mary Silva,R,32.2,160,72,772031,20.7
+WA-02,Rick Larsen,D,66.5,Edwin Feller,R,33.1,171,56,769105,22.2
+WA-03,Marie Gluesenkamp Perez,D,53.7,John Braun,R,45.4,95,28,769308,12.3
+WA-04,Amanda McKinney,R,53.5,John Duresky,D,46.3,579,224,768710,75.3
+WA-05,Michael Baumgartner,R,52.1,Carmela Conroy,D,47.5,180,75,774871,23.2
+WA-06,Emily Randall,D,62.5,Teresa Fox,R,37.3,90,30,773278,11.6
+WA-07,Pramila Jayapal,D,87.6,Nirav Sheth,R,12.0,31,4,769663,4.0
+WA-08,Kim Schrier,D,57.2,Spencer Meline,R,42.6,208,100,769847,27.0
+WA-09,Adam Smith,D,75.7,Doug Basler,R,23.5,291,82,768838,37.8
+WA-10,Marilyn Strickland,D,64.0,Chris Chung,R,35.4,186,24,769630,24.2
+WI-01,Mitchell Berman,D,51.9,Bryan Steil,R,48.0,249,129,736715,33.8
+WI-02,Mark Pocan,D,97.6,,,,184,56,736715,25.0
+WI-03,Rebecca Cooke,D,52.4,Derrick Van Orden,R,45.8,263,87,736716,35.7
+WI-04,Gwen Moore,D,79.9,Tim Rogers,R,17.5,263,56,736714,35.7
+WI-05,Scott Fitzgerald,R,59.0,Andrew Beck,D,40.9,256,86,736715,34.7
+WI-06,Glenn Grothman,R,52.8,Brad Smith,D,43.3,313,53,736714,42.5
+WI-07,Michael Alfonso,R,56.3,Fred Clark,D,43.6,212,107,736715,28.8
+WI-08,Tony Wied,R,54.1,Rick Crosson,D,45.9,252,67,736714,34.2
+WV-01,Carol Miller,R,57.1,Vince George,D,39.6,52,20,896067,5.8
+WV-02,Riley Moore,R,59.4,Ace Parsi,D,40.6,103,75,897649,11.5
+WY-01,Chuck Gray,R,54.2,Lisa Kinney,D,33.5,63,10,576851,10.9
